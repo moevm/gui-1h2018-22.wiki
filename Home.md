@@ -45,7 +45,7 @@ Model-View-Controller — схема разделения данных прил�
 * 	Представление (View) отвечает за отображение данных модели пользователю, реагируя на изменения модели.
 * 	Контроллер (Controller) интерпретирует действия пользователя, оповещая модель о необходимости изменений.
 
-![](http://www.pvsm.ru/images/sozdaem-prototip-mikrofreimvorka-na-PHP-chast-1-realizaciya-MVC-shablona-2.png)
+![](https://drive.google.com/drive/folders/1iFddw06AamfxE2OuGJ1l_v6Ndj_JyXZX)
 
 
 * В качестве view выступают виджеты

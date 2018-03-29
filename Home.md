@@ -47,7 +47,3 @@ Model-View-Controller — схема разделения данных прил�
 
 ![](https://i.imgur.com/FjIvP0y.png)
 
-
-* В качестве view выступают виджеты
-* Controller - сигналы и слоты связанные конектами
-* Model - класс LevelManager

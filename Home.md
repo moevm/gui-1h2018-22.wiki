@@ -46,3 +46,8 @@ Model-View-Controller — схема разделения данных прил�
 * 	Контроллер (Controller) интерпретирует действия пользователя, оповещая модель о необходимости изменений.
 
 ![](http://www.pvsm.ru/images/sozdaem-prototip-mikrofreimvorka-na-PHP-chast-1-realizaciya-MVC-shablona-2.png)
+
+
+* В качестве view выступают виджеты
+* Controller - сигналы и слоты связанные конектами
+* Model - класс LevelManager
